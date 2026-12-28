@@ -57,6 +57,7 @@ Software and extensions designed to turn authentic media into interactive learni
 
 - [LUTE (Language Understanding Through Text Employment)](https://github.com/LUTE-org/lute-v3) — Open-source Web-based learning tool for reading foreign text with integrated dictionary lookups and term tracking.
 - [Jidoujisho](https://github.com/lrorpilla/jidoujisho) — Mobile reader application integrating popup dictionaries, text parsing, and instant card creation for language immersion.
+- [MiraLingo Audio Reader](https://miralingo.app/audio-reader) — Web reader for following written passages alongside chapter audio in multiple languages.
 
 ### Video & Audio Tools
 
